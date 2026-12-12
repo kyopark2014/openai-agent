@@ -193,6 +193,7 @@ with st.sidebar:
         "🖊️ 사용 모델을 선택하세요",
         (
             "OpenAI GPT 5.5",
+            "OpenAI GPT 6.3 Astra",
             "OpenAI GPT 6.2 Astra",
     "OpenAI GPT 6.2 Sol",
     "OpenAI GPT 6 Astra",
