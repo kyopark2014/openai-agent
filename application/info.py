@@ -210,9 +210,13 @@ openai_oss_20b_models = [
 def get_model_info(model_name: str) -> list[dict]:
     if model_name == "OpenAI GPT 5.5":
         return openai_gpt_5_5_models
-    if model_name == "OpenAI GPT 6.2 Astra",
-    "OpenAI GPT 6.2 Sol",
-    "OpenAI GPT 6 Astra":
+    if model_name == "OpenAI GPT 6.3 Astra":
+        return openai_gpt_6_3_astra_models
+    if model_name == "OpenAI GPT 6.2 Astra":
+        return openai_gpt_6_2_astra_models
+    if model_name == "OpenAI GPT 6.2 Sol":
+        return openai_gpt_6_2_sol_models
+    if model_name == "OpenAI GPT 6 Astra":
         return openai_gpt_6_astra_models
     if model_name == "OpenAI GPT 6.1 Sol":
         return openai_gpt_6_1_sol_models
